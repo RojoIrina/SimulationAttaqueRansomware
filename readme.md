@@ -14,10 +14,8 @@ Application éducative simulant une attaque par cheval de Troie pour le projet d
 ### Depuis les sources Python
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/projet-m1-trojan-sim.git
+git clone https://github.com/RojoIrina/SimulationAttaqueRansomware.git
 
-# Aller dans le dossier
-cd projet-m1-trojan-sim
 
 # Exécuter directement
 python main.py
