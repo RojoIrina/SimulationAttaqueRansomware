@@ -14,8 +14,7 @@ Application éducative simulant une attaque par cheval de Troie pour le projet d
 ### Depuis les sources Python
 ```bash
 # Cloner le repository
-git clone https://github.com/RojoIrina/SimulationAttaqueRansomware.git
-
+git clone https://github.com/RojoIrina/SimulationAttaqueMalware.git
 
 # Exécuter directement
 python main.py
